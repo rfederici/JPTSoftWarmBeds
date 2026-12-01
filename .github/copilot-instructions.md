@@ -24,7 +24,7 @@ The [JPT] Soft Warm Beds (Continued) mod for RimWorld updates and enhances the v
 
 ## XML Integration
 
-The mod uses XML files to define new game elements such as stats, jobs, thing categories, things, and work givers. These files are located in the `Defs` directory.
+The mod uses XML files to define new game elements such as stats, jobs, thing categories, things, and work givers. Shared defs and patches live in `Shared/Common`. Files that differ by game version live in one `Shared/FromX`, `Shared/UpToX`, or `Shared/OnlyX` folder, and `LoadFolders.xml` selects them. The `1.x` folders contain only that version's assemblies. Do not copy a patch into each version folder.
 
 Example XML file: `Defs/Stats.xml`
 
