@@ -1,0 +1,10 @@
+---
+description: Squash branch work into one commit when merging to main
+alwaysApply: true
+---
+
+# Merges to main
+
+When merging a branch into `main`, squash it into one commit. Do not merge a branch with multiple commits, and do not push those commits to `main` individually.
+
+Use `git merge --squash`, then one commit whose message covers the whole branch. Push that single commit to `main`.
